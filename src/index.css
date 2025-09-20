@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Artisan-inspired earthy palette */
+    --background: 30 15% 97%;
+    --foreground: 25 20% 15%;
+
+    --card: 35 25% 98%;
+    --card-foreground: 25 20% 15%;
+
+    --popover: 35 25% 98%;
+    --popover-foreground: 25 20% 15%;
+
+    /* Warm terracotta primary */
+    --primary: 15 75% 55%;
+    --primary-foreground: 30 15% 97%;
+
+    /* Sage green secondary */
+    --secondary: 95 25% 75%;
+    --secondary-foreground: 25 20% 15%;
+
+    /* Soft cream muted */
+    --muted: 40 20% 92%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Warm accent */
+    --accent: 35 45% 85%;
+    --accent-foreground: 25 20% 15%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 30 15% 97%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 15 75% 55%;
+
+    /* Custom artisan colors */
+    --craft-brown: 25 35% 25%;
+    --warm-cream: 45 25% 95%;
+    --sage-green: 95 25% 65%;
+    --terracotta: 15 75% 55%;
+    --clay-orange: 25 85% 65%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--clay-orange)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--warm-cream)));
+    --gradient-artisan: linear-gradient(135deg, hsl(var(--craft-brown)), hsl(var(--terracotta)));
+
+    /* Shadows */
+    --shadow-craft: 0 8px 32px -8px hsl(var(--craft-brown) / 0.15);
+    --shadow-warm: 0 8px 32px -8px hsl(var(--terracotta) / 0.2);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode with warm tones */
+    --background: 25 15% 8%;
+    --foreground: 30 15% 92%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 30 15% 92%;
+
+    --popover: 25 20% 12%;
+    --popover-foreground: 30 15% 92%;
+
+    --primary: 15 75% 60%;
+    --primary-foreground: 25 15% 8%;
+
+    --secondary: 25 15% 18%;
+    --secondary-foreground: 30 15% 92%;
+
+    --muted: 25 15% 18%;
+    --muted-foreground: 30 10% 65%;
+
+    --accent: 25 15% 18%;
+    --accent-foreground: 30 15% 92%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 30 15% 92%;
+
+    --border: 25 15% 18%;
+    --input: 25 15% 18%;
+    --ring: 15 75% 60%;
+
+    /* Dark mode custom colors */
+    --craft-brown: 25 25% 85%;
+    --warm-cream: 30 15% 15%;
+    --sage-green: 95 20% 40%;
+    --terracotta: 15 75% 60%;
+    --clay-orange: 25 75% 70%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--clay-orange)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--muted)));
+    --gradient-artisan: linear-gradient(135deg, hsl(var(--terracotta)), hsl(var(--craft-brown)));
+
+    /* Dark shadows */
+    --shadow-craft: 0 8px 32px -8px hsl(0 0% 0% / 0.3);
+    --shadow-warm: 0 8px 32px -8px hsl(var(--primary) / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
